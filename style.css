@@ -317,3 +317,35 @@ form btn2{
     color: #ff004f;
 }
 /*-----------------css for small screens------------- */
+@media only screen and (max-width: 768px){
+    .header-text{
+        text-align: center;
+        margin-top: 40%;
+    }
+    .header-text h1{
+        font-size: 40px;
+    }
+    nav ul{
+        width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+    nav ul li{
+        margin: 0 10px;
+    }
+    #about .row, #contact .row{
+        flex-direction: column;
+    }
+    .about-col-1, .about-col-2, .contact-left, .contact-right{
+        flex-basis: 100%;
+    }
+    .about-col-1 img{
+        margin-bottom: 30px;
+    }
+    .tab-titles{
+        flex-direction: column;
+    }
+    .tab-links{
+        margin: 10px 0;
+    }
+}
